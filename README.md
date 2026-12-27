@@ -1,13 +1,21 @@
 # Personal Portfolio Website
 
-A simple and responsive portfolio website built using HTML and CSS to showcase my profile, skills, projects, and achievements.
+A personal portfolio website built using HTML and CSS to showcase my profile, skills, work experience, projects, and achievements.
 
 ## Features
-- Displays personal and professional information  
-- Shows education and technical skills  
-- Highlights projects and achievements  
-- Includes contact details  
+- About me section
+- Education and work experience
+- Technical skills
+- Personal projects
+- Achievements and certifications
+- Contact information
 
 ## Technologies Used
-- HTML  
-- CSS  
+- HTML5
+- CSS3
+
+## Live Website
+[View My Portfolio](https://anjanrajuhovale.github.io/Portfolio/)
+
+## Author
+Anjan Raju Hovale
